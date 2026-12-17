@@ -373,5 +373,749 @@
     ],
     "offre": "",
     "verifiee": false
+  },
+  {
+    "nom": "SOBEBRA",
+    "categorie": "alimentation",
+    "ville": "Cotonou",
+    "description": "Bière, sodas, eau minérale. Adresse : Akpakpa, PK 2,5 route de Porto-Novo.",
+    "contact": "+229 01 97 97 46 61",
+    "lien": "https://sobebra.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "bière",
+      "sodas",
+      "eau minérale",
+      "agroalimentaire (boissons)"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Les Grands Moulins du Bénin (GMB)",
+    "categorie": "alimentation",
+    "ville": "Cotonou",
+    "description": "Farine de boulangerie. Adresse : Akpakpa.",
+    "contact": "+229 01 21 33 08 17",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "farine de boulangerie",
+      "agroalimentaire"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Tolaro Global",
+    "categorie": "alimentation",
+    "ville": "Parakou",
+    "description": "Noix de cajou transformées, export.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "noix de cajou transformées",
+      "export",
+      "agroalimentaire"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Fludor-Bénin SA",
+    "categorie": "alimentation",
+    "ville": "Bohicon",
+    "description": "Huile de coton et de soja, tourteaux.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "huile de coton",
+      "de soja",
+      "tourteaux",
+      "agroalimentaire"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Centre Songhaï",
+    "categorie": "agriculture",
+    "ville": "Porto-Novo",
+    "description": "Légumes bio, eau minérale, jus, sirops, moringa. Adresse : point de vente à Cotonou (Akpakpa).",
+    "contact": "+229 01 96 68 99 09",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "légumes bio",
+      "eau minérale",
+      "jus",
+      "sirops",
+      "moringa",
+      "agroalimentaire"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Bio PHARM",
+    "categorie": "alimentation",
+    "ville": "Zè",
+    "description": "Jus d'ananas.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "jus d'ananas",
+      "agroalimentaire"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Sel iodé Xwlajè (salicultrices de Djègbadji)",
+    "categorie": "alimentation",
+    "ville": "Ouidah",
+    "description": "Sel iodé. Adresse : Djègbadji.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "sel iodé",
+      "agroalimentaire / artisanat"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "SBTC (Société Béninoise de Transformation de Coton)",
+    "categorie": "commerce",
+    "ville": "Cotonou",
+    "description": "Transformation du coton, fil, tissu.",
+    "contact": "",
+    "lien": "https://sbtc.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "transformation du coton",
+      "fil",
+      "tissu",
+      "industrie textile"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "ATC Industrie du Bois SA",
+    "categorie": "menuiserie",
+    "ville": "Allada",
+    "description": "Scierie, bois transformé, mobilier. Adresse : Kpodjava, showroom à Cotonou.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "scierie",
+      "bois transformé",
+      "mobilier",
+      "industrie du bois"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CGTS",
+    "categorie": "btp",
+    "ville": "Cotonou",
+    "description": "Bâtiments, voirie, assainissement, ouvrages. Adresse : Fidjrossè.",
+    "contact": "+229 01 95 59 28 28",
+    "lien": "https://cgts.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "bâtiments",
+      "voirie",
+      "assainissement",
+      "ouvrages",
+      "btp"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Glory BTP Group",
+    "categorie": "btp",
+    "ville": "Abomey-Calavi",
+    "description": "Plans, devis, construction de bâtiments. Adresse : Togba.",
+    "contact": "",
+    "lien": "https://glorybtpgroup.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "plans",
+      "devis",
+      "construction de bâtiments",
+      "btp"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "BIS Business Innovation Solutions",
+    "categorie": "imprimerie",
+    "ville": "Cotonou",
+    "description": "T-shirts personnalisés, objets publicitaires, support informatique.",
+    "contact": "",
+    "lien": "https://bis.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "t-shirts personnalisés",
+      "objets publicitaires",
+      "support informatique",
+      "services / textile"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Lolo Andoche",
+    "categorie": "mode",
+    "ville": "Cotonou",
+    "description": "Prêt-à-porter en kanvô (tissu tissé main). Adresse : Étoile Rouge.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "prêt-à-porter en kanvô (tissu tissé main)",
+      "mode / artisanat"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "DigiWeb SARL",
+    "categorie": "services",
+    "ville": "Porto-Novo",
+    "description": "Sites web, référencement, réseaux, matériel informatique, formation.",
+    "contact": "+229 01 69 61 99 99",
+    "lien": "https://digiweb.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "sites web",
+      "référencement",
+      "réseaux",
+      "matériel informatique",
+      "formation",
+      "tech / numérique"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Kkiapay (Open SI)",
+    "categorie": "services",
+    "ville": "Bénin",
+    "description": "Paiement mobile money et carte pour sites et applis.",
+    "contact": "",
+    "lien": "https://kkiapay.me",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "paiement mobile money",
+      "carte pour sites",
+      "applis",
+      "tech / fintech"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "FedaPay",
+    "categorie": "services",
+    "ville": "Cotonou",
+    "description": "Paiement en ligne pour e-commerce. Adresse : Sainte Rita.",
+    "contact": "+229 01 63 95 43 13",
+    "lien": "https://fedapay.com",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "paiement en ligne pour e-commerce",
+      "tech / fintech"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Isocel",
+    "categorie": "telecoms",
+    "ville": "Cotonou",
+    "description": "Internet fibre optique, entreprises et particuliers.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "internet fibre optique",
+      "entreprises",
+      "particuliers",
+      "télécom"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Erevan Shopping Center (Super U)",
+    "categorie": "commerce",
+    "ville": "Cotonou",
+    "description": "Supermarché, alimentation, maison. Adresse : Haie Vive.",
+    "contact": "+229 01 21 30 84 40",
+    "lien": "https://erevanbenin.com",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "supermarché",
+      "alimentation",
+      "maison",
+      "commerce"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CFAO Mobility Bénin",
+    "categorie": "commerce",
+    "ville": "Cotonou",
+    "description": "Véhicules neufs dont électriques BYD, vente et location. Adresse : Ganhi.",
+    "contact": "",
+    "lien": "https://cfaogroup.com",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "véhicules neufs dont électriques BYD",
+      "vente",
+      "location",
+      "commerce automobile"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Ecobank Bénin, agence de Lokossa",
+    "categorie": "banque",
+    "ville": "Lokossa",
+    "description": "Comptes, crédit, transferts. Adresse : face à la mairie.",
+    "contact": "+229 01 22 41 02 80",
+    "lien": "https://ecobank.com",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "comptes",
+      "crédit",
+      "transferts",
+      "banque"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Bank of Africa Bénin, agence de Hillacondji",
+    "categorie": "banque",
+    "ville": "Grand-Popo",
+    "description": "Comptes, crédit, change. Adresse : Hillacondji.",
+    "contact": "+229 01 21 31 32 28",
+    "lien": "https://boabenin.com",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "comptes",
+      "crédit",
+      "change",
+      "banque"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CLCAM Lokossa",
+    "categorie": "banque",
+    "ville": "Lokossa",
+    "description": "Épargne, crédit. Adresse : centre, face à la mairie.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CLCAM Comè",
+    "categorie": "banque",
+    "ville": "Comè",
+    "description": "Épargne, crédit. Adresse : route de Grand-Popo.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CREP d'Athiémé",
+    "categorie": "banque",
+    "ville": "Athiémé",
+    "description": "Épargne, crédit. Adresse : Atchontoé.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CAVECA Djèhadji",
+    "categorie": "banque",
+    "ville": "Lokossa",
+    "description": "Épargne, crédit. Adresse : Djèhadji.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CREP de Comè",
+    "categorie": "banque",
+    "ville": "Comè",
+    "description": "Épargne, crédit. Adresse : route de Possotomè.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "FECECAM-Bénin",
+    "categorie": "banque",
+    "ville": "Abomey-Calavi",
+    "description": "Épargne, crédit. Adresse : Zoca.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "PADME",
+    "categorie": "banque",
+    "ville": "Cotonou",
+    "description": "Crédit aux micro et petites entreprises. Adresse : Saint-Michel.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "crédit aux micro",
+      "petites entreprises",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Vital Finance Bénin",
+    "categorie": "banque",
+    "ville": "Cotonou",
+    "description": "Épargne, crédit.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "épargne",
+      "crédit",
+      "microfinance"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Auberge Chez Théo",
+    "categorie": "hotellerie",
+    "ville": "Possotomè",
+    "description": "Hôtel, bungalows, restaurant au bord du lac Ahémé. Adresse : Bopa.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "hôtel",
+      "bungalows",
+      "restaurant au bord du lac Ahémé",
+      "hôtellerie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Hotel Village Vacances Awalé Plage",
+    "categorie": "hotellerie",
+    "ville": "Grand-Popo",
+    "description": "Hôtel en bord de plage, piscine, restaurant.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "hôtel en bord de plage",
+      "piscine",
+      "restaurant",
+      "hôtellerie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Hôtel Bel Azur Grand-Popo",
+    "categorie": "hotellerie",
+    "ville": "Grand-Popo",
+    "description": "Hôtel, plage, restaurant, salle de conférence. Adresse : RNIE1.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "hôtel",
+      "plage",
+      "restaurant",
+      "salle de conférence",
+      "hôtellerie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Bénin Métropole Hôtel",
+    "categorie": "hotellerie",
+    "ville": "Parakou",
+    "description": "Hôtel, restaurant, salles de conférence, coworking. Adresse : face à l'université.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "hôtel",
+      "restaurant",
+      "salles de conférence",
+      "coworking",
+      "hôtellerie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "CHIC (Centre Hospitalier International de Calavi)",
+    "categorie": "sante",
+    "ville": "Abomey-Calavi",
+    "description": "Clinique, 18 spécialités dont cardiologie et oncologie.",
+    "contact": "+229 01 21 40 01 11",
+    "lien": "https://chichopital.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "clinique",
+      "18 spécialités dont cardiologie",
+      "oncologie",
+      "santé"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Pharmacie Camp Guézo",
+    "categorie": "sante",
+    "ville": "Cotonou",
+    "description": "Médicaments, parapharmacie. Adresse : Cadjehoun.",
+    "contact": "+229 01 21 31 35 55",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "médicaments",
+      "parapharmacie",
+      "pharmacie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Pharmacie du Plateau",
+    "categorie": "sante",
+    "ville": "Parakou",
+    "description": "Médicaments, parapharmacie.",
+    "contact": "+229 01 64 05 04 05",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "médicaments",
+      "parapharmacie",
+      "pharmacie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Pharmacie Carrefour Gbodjè",
+    "categorie": "sante",
+    "ville": "Porto-Novo",
+    "description": "Médicaments, parapharmacie. Adresse : bd du Cinquantenaire.",
+    "contact": "+229 01 20 24 70 61",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "médicaments",
+      "parapharmacie",
+      "pharmacie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Pharmacie Akassato",
+    "categorie": "sante",
+    "ville": "Abomey-Calavi",
+    "description": "Médicaments, parapharmacie. Adresse : Akassato, RNIE2.",
+    "contact": "+229 01 21 04 90 72",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "médicaments",
+      "parapharmacie",
+      "pharmacie"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "SONEB",
+    "categorie": "energie",
+    "ville": "Cotonou",
+    "description": "Eau potable, branchements.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "eau potable",
+      "branchements",
+      "eau"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Port Autonome de Cotonou",
+    "categorie": "transport",
+    "ville": "Cotonou",
+    "description": "Port, conteneurs, vrac.",
+    "contact": "+229 01 21 31 21 93",
+    "lien": "https://portdecotonou.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "port",
+      "conteneurs",
+      "vrac",
+      "transport / logistique"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "Baobab Express",
+    "categorie": "transport",
+    "ville": "Bénin",
+    "description": "Bus interurbains Cotonou, Parakou, Comè, Lokossa, Bohicon, Dassa, Savè, Azovè.",
+    "contact": "",
+    "lien": "",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "bus interurbains Cotonou",
+      "Parakou",
+      "Comè",
+      "Lokossa",
+      "Bohicon",
+      "Dassa",
+      "Savè",
+      "Azovè",
+      "transport"
+    ],
+    "offre": "",
+    "verifiee": false
+  },
+  {
+    "nom": "La Poste du Bénin, agence de Lokossa",
+    "categorie": "transport",
+    "ville": "Lokossa",
+    "description": "Courrier, colis, Poste Voyages. Adresse : face à la Maison de la Culture.",
+    "contact": "+229 01 22 41 11 13",
+    "lien": "https://laposte.bj",
+    "membreFondateur": false,
+    "avis": [],
+    "motsCles": [
+      "courrier",
+      "colis",
+      "Poste Voyages",
+      "services / transport"
+    ],
+    "offre": "",
+    "verifiee": false
   }
 ]
